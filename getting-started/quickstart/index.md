@@ -93,5 +93,5 @@ result = await sourcery.aextract(request)
 
 ## What To Do Next
 
-- Move to [Build a Pipeline](https://jolovicdev.github.io/sourcery/guides/build-a-pipeline/index.md) for mixed-source ingestion.
-- Move to [Runtime and Tuning](https://jolovicdev.github.io/sourcery/guides/runtime-and-tuning/index.md) for reliability/throughput tuning.
+- Move to [Build a Pipeline](https://brentonbluehouse.github.io/sourcery/guides/build-a-pipeline/index.md) for mixed-source ingestion.
+- Move to [Runtime and Tuning](https://brentonbluehouse.github.io/sourcery/guides/runtime-and-tuning/index.md) for reliability/throughput tuning.
